@@ -426,7 +426,8 @@
   },
   {
     "draft": "drafts/injection-substation-33-11kv-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-11-28T22:02:43.971866Z"
   },
   {
     "draft": "drafts/types-of-circuit-breakers-2026-11-23.md",
