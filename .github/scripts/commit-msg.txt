@@ -1,1 +1,1 @@
-Publish blog post: types-of-circuit-breakers
+Publish blog post: soft-starter-guide

@@ -436,7 +436,8 @@
   },
   {
     "draft": "drafts/soft-starter-guide-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-01T05:34:35.767808Z"
   },
   {
     "draft": "drafts/transformer-oil-testing-2026-11-23.md",
