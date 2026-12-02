@@ -441,7 +441,8 @@
   },
   {
     "draft": "drafts/transformer-oil-testing-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-02T12:57:13.719311Z"
   },
   {
     "draft": "drafts/generator-excitation-system-2026-11-23.md",
