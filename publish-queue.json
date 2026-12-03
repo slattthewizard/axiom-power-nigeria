@@ -446,7 +446,8 @@
   },
   {
     "draft": "drafts/generator-excitation-system-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-03T17:04:34.693324Z"
   },
   {
     "draft": "drafts/generator-protection-relays-2026-11-23.md",
