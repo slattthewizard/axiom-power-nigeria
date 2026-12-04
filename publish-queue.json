@@ -451,7 +451,8 @@
   },
   {
     "draft": "drafts/generator-protection-relays-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-04T22:22:24.510714Z"
   },
   {
     "draft": "drafts/shaft-alignment-guide-2026-11-23.md",
