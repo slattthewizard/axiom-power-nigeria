@@ -466,7 +466,8 @@
   },
   {
     "draft": "drafts/power-plant-heat-rate-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-08T04:02:36.219633Z"
   },
   {
     "draft": "drafts/rankine-cycle-explained-2026-11-23.md",
