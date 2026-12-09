@@ -471,7 +471,8 @@
   },
   {
     "draft": "drafts/rankine-cycle-explained-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-09T01:11:30.894079Z"
   },
   {
     "draft": "drafts/cooling-tower-guide-2026-11-23.md",
