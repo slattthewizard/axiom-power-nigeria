@@ -476,7 +476,8 @@
   },
   {
     "draft": "drafts/cooling-tower-guide-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-10T05:32:22.262694Z"
   },
   {
     "draft": "drafts/heat-exchanger-types-2026-11-23.md",
