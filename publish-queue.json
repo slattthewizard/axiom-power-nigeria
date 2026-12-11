@@ -481,7 +481,8 @@
   },
   {
     "draft": "drafts/heat-exchanger-types-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-11T07:29:13.546447Z"
   },
   {
     "draft": "drafts/fire-tube-vs-water-tube-boiler-2026-11-23.md",
