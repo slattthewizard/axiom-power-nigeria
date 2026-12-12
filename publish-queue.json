@@ -486,7 +486,8 @@
   },
   {
     "draft": "drafts/fire-tube-vs-water-tube-boiler-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-12T07:25:46.830567Z"
   },
   {
     "draft": "drafts/boiler-water-treatment-2026-11-23.md",
