@@ -491,7 +491,8 @@
   },
   {
     "draft": "drafts/boiler-water-treatment-2026-11-23.md",
-    "published": false
+    "published": true,
+    "publishedAt": "2026-12-13T05:50:53.385463Z"
   },
   {
     "draft": "drafts/steam-trap-guide-2026-11-23.md",
